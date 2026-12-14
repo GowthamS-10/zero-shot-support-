@@ -1,0 +1,10 @@
+Model: Qwen/Qwen2.5-0.5B-Instruct (7ae557604adf67be50417f59c2c2f167def9a775)
+A ticket is correct when both labels match. Incomplete pairs count as incorrect.
+v1 (full prompt): 1/10 correct (10%)
+  Exact JSON: 7/10; incomplete pairs: 0/10
+v2 (no output format): 0/10 correct (0%)
+  Exact JSON: 0/10; incomplete pairs: 9/10
+  v1 to v2 changed tickets: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+v3 (no constraints): 0/10 correct (0%)
+  Exact JSON: 0/10; incomplete pairs: 9/10
+  v2 to v3 changed tickets: 1, 2, 3, 5, 6, 7, 8, 9

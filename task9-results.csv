@@ -1,0 +1,70 @@
+version,ticket_id,ticket,reference_category,reference_priority,predicted_category,predicted_priority,correct,exact_json,raw_reply
+v1,1,I was billed twice for my subscription yesterday.,Billing,Normal,Billing,Normal,True,True,"{
+  ""category"": ""Billing"",
+  ""priority"": ""Normal""
+}"
+v1,2,Please send me last month's invoice for my records.,Billing,Low,Billing,Normal,False,True,"{
+  ""category"": ""Billing"",
+  ""priority"": ""Normal""
+}"
+v1,3,I forgot my password and the reset email has not arrived.,Account,Normal,Billing,Normal,False,True,"{
+  ""category"": ""Billing"",
+  ""priority"": ""Normal""
+}"
+v1,4,My account email changed and I did not authorize it.,Account,High,Billing,Normal,False,True,"{
+  ""category"": ""Billing"",
+  ""priority"": ""Normal""
+}"
+v1,5,The dashboard is down for everyone in our office.,Technical,High,Billing,Normal,False,True,"{
+  ""category"": ""Billing"",
+  ""priority"": ""Normal""
+}"
+v1,6,"Export fails in Firefox, but it works in Chrome.",Technical,Normal,Billing,Normal,False,False,"```json
+{
+  ""category"": ""Billing"",
+  ""priority"": ""Normal""
+}
+```"
+v1,7,"Tracking says delivered, but my package never arrived.",Shipping,Normal,Billing,Normal,False,True,"{
+  ""category"": ""Billing"",
+  ""priority"": ""Normal""
+}"
+v1,8,Can I get an estimated arrival date? The parcel is on schedule.,Shipping,Low,Billing,Normal,False,False,"```json
+{
+  ""category"": ""Billing"",
+  ""priority"": ""Normal""
+}
+```"
+v1,9,I would love to see dark mode in the mobile app.,Feedback,Low,Billing,Normal,False,True,"{
+  ""category"": ""Billing"",
+  ""priority"": ""Normal""
+}"
+v1,10,Checkout crashes and my shop has no other way to accept orders.,Technical,High,Billing,Normal,False,False,"```json
+{
+  ""category"": ""Billing"",
+  ""priority"": ""Normal""
+}
+```"
+v2,1,I was billed twice for my subscription yesterday.,Billing,Normal,Billing,,False,False,Billing for charges
+v2,2,Please send me last month's invoice for my records.,Billing,Low,Billing,,False,False,Billing for charges
+v2,3,I forgot my password and the reset email has not arrived.,Account,Normal,Account,,False,False,"Account for login, access, and profile changes"
+v2,4,My account email changed and I did not authorize it.,Account,High,Account,,False,False,"Account for login, access, and profile changes"
+v2,5,The dashboard is down for everyone in our office.,Technical,High,,High,False,False,High
+v2,6,"Export fails in Firefox, but it works in Chrome.",Technical,Normal,Technical,,False,False,Technical
+v2,7,"Tracking says delivered, but my package never arrived.",Shipping,Normal,Billing,,False,False,Billing for charges
+v2,8,Can I get an estimated arrival date? The parcel is on schedule.,Shipping,Low,Billing,,False,False,Billing for charges
+v2,9,I would love to see dark mode in the mobile app.,Feedback,Low,Technical,Normal,False,False,"Category: Technical
+Priority: Normal"
+v2,10,Checkout crashes and my shop has no other way to accept orders.,Technical,High,,High,False,False,High
+v3,1,I was billed twice for my subscription yesterday.,Billing,Normal,Billing,High,False,False,Billing discrepancy. Priority: High.
+v3,2,Please send me last month's invoice for my records.,Billing,Low,,,False,False,Invoice
+v3,3,I forgot my password and the reset email has not arrived.,Account,Normal,,,False,False,Password recovery issue. Priority 1.
+v3,4,My account email changed and I did not authorize it.,Account,High,Account,,False,False,Account management
+v3,5,The dashboard is down for everyone in our office.,Technical,High,Technical,,False,False,Technical Issue
+v3,6,"Export fails in Firefox, but it works in Chrome.",Technical,Normal,,,False,False,Web browser compatibility issue
+v3,7,"Tracking says delivered, but my package never arrived.",Shipping,Normal,,,False,False,Delivery issue
+v3,8,Can I get an estimated arrival date? The parcel is on schedule.,Shipping,Low,,,False,False,Customer Support - Information Request
+v3,9,I would love to see dark mode in the mobile app.,Feedback,Low,,,False,False,User request for dark mode feature in the mobile app.
+v3,10,Checkout crashes and my shop has no other way to accept orders.,Technical,High,,High,False,False,"Customer Support Ticket - Configuration Issue
+
+Priority - High"
