@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Task9 zero-shot classifier",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/Task9.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
